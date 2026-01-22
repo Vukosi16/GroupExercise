@@ -1,6 +1,12 @@
-﻿namespace GroupExercise.Services.Interfaces
+﻿using GroupExercise.Domain.Entities;
+using GroupExercise.DTOs.Skill;
+
+namespace GroupExercise.Services.Interfaces
 {
-    public class ISkillService
+    public interface ISkillService
     {
+        Task<IEnumerable<SkillDTO>> GetCreatedSkillsLastYearAsync();
+        Task<SkillDTO> CreateSkillAsync(CreateSkillDTO dto);
     }
 }
+ 

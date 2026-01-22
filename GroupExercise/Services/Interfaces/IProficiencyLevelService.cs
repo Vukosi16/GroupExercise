@@ -2,7 +2,7 @@
 
 namespace GroupExercise.Services.Interfaces
 {
-    public class IProficiencyLevelService
+    public interface IProficiencyLevelService
     {
         Task<IEnumerable<ProficiencyLevel>> GetAllActiveAsync();
         Task<bool> DeleteAsync(Guid id);

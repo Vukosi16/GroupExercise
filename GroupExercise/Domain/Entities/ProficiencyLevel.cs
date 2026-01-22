@@ -1,6 +1,6 @@
 ﻿namespace GroupExercise.Domain.Entities
 {
-    public class ProfficiancyLevel
+    public class ProficiencyLevel
     {
         public int ProfficiancyLevelId { get; set; }
         public Guid ProfficiancyLevelKey { get; set; }

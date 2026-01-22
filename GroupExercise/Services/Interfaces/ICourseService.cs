@@ -1,6 +1,11 @@
-﻿namespace GroupExercise.Services.Interfaces
+﻿using GroupExercise.Domain.Entities;
+using GroupExercise.DTOs.Course;
+
+namespace GroupExercise.Services.Interfaces
 {
-    public class ICourseService
+    public interface ICourseService
     {
+        Task<IEnumerable<CourseDTO>> GetListApprovedCourseAsync();
+        Task<CourseDTO> UpdateCourseAsync(UpdateCourseDTO dto);
     }
 }
