@@ -13,7 +13,6 @@
   <ItemGroup>
     <Folder Include="Presentaion\Controllers\" />
     <Folder Include="Presentaion\" />
-    <Folder Include="Services\Interfaces\" />
   </ItemGroup>
 
 </Project>
