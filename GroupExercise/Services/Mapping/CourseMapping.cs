@@ -43,6 +43,7 @@ namespace GroupExercise.Services.Mapping
         {
             return new Course()
             {
+                CourseKey = dto.CourseKey,
                 CourseName = dto.CourseName,
                 CourseDescription = dto.CourseDescription,
                 CoursePrice = dto.CoursePrice
