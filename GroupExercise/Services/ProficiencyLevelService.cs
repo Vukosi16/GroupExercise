@@ -7,7 +7,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace GroupExercise.Services
 {
-    public class ProfeciencyLevelService : IProficiencyLevelService
+    public class ProficiencyLevelService : IProficiencyLevelService
     {
         public readonly AppDbContext _dbContext;
 
